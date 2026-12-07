@@ -773,7 +773,7 @@ function busTalkApp() {
             // medbasha - Tiempos recalibrados a 63 min reales en L01 para ritmo constante sin prisa
             const tiempos = {
                 "Ciu-Ferr": 21, "Ferr-Mer": 10, "Mer-Alaior C.": 10, "Alaior C.-Alaior P.": 5, "Alaior P.-Argen": 5, "Argen-Maó": 14,
-                "Maó-Argen": 13, "Argen-Alaior P.": 5, "Alaior P.-Alaior C.": 5, "Alaior C.-Mer": 10, "Mer-Ferr": 10, "Ferr-Ciu": 21,
+                "Maó-Argen": 13, "Argen-Alaior P.": 5, "Alaior P.-Alaior C.": 5, "Alaior C.-Mer": 10, "Mer-Ferr": 10, "Ferr-Ciu": 22,
                 "Ciu-Maó": 45, "Maó-Ciu": 45,
                 "Maó-Fontanilles": 5, "Fontanilles-Castell": 5, "Castell-Fontanilles": 5, "Fontanilles-Maó": 5,
                 "Maó-H. Mateu Orfila": 6, "H. Mateu Orfila-S. Lluís": 6, "S. Lluís-H. Mateu Orfila": 6, "H. Mateu Orfila-Maó": 6,
